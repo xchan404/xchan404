@@ -84,7 +84,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/neutral-languages.svg">
-  <img src="assets/anime-languages.svg" width="100%" alt="Top languages by code size: Python 61.7%, JavaScript 13.3%, TypeScript 10.7%, CSS 7.3%, HTML 3.2%, Shell 2.2%">
+  <img src="assets/anime-languages.svg" width="100%" alt="Top languages by code size: Python 61.1%, JavaScript 14.0%, TypeScript 10.6%, CSS 7.3%, HTML 3.1%, Shell 2.2%">
 </picture>
 
 <p align="center">
@@ -94,7 +94,7 @@
   </picture>
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=xchan404&layout=compact&langs_count=8&card_width=345&bg_color=F4F4F1&title_color=2F4BC4&text_color=1B1B1B&border_color=C9C9C4&border_radius=4">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=xchan404&layout=compact&langs_count=8&card_width=345&bg_color=1F1B44&title_color=FF7EB6&text_color=F6F1FF&border_color=F6F1FF&border_radius=8" height="175" alt="Top languages by code size: Python 61.7%, JavaScript 13.3%, TypeScript 10.7%, CSS 7.3%, HTML 3.2%, Shell 2.2%">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=xchan404&layout=compact&langs_count=8&card_width=345&bg_color=1F1B44&title_color=FF7EB6&text_color=F6F1FF&border_color=F6F1FF&border_radius=8" height="175" alt="Top languages by code size: Python 61.1%, JavaScript 14.0%, TypeScript 10.6%, CSS 7.3%, HTML 3.1%, Shell 2.2%">
   </picture>
 </p>
 
@@ -105,7 +105,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/neutral-contrib.svg">
-  <img src="assets/anime-contrib.svg" width="100%" alt="169 contributions in the last year">
+  <img src="assets/anime-contrib.svg" width="100%" alt="173 contributions in the last year">
 </picture>
 
 <picture>
