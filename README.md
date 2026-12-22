@@ -105,7 +105,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/neutral-contrib.svg">
-  <img src="assets/anime-contrib.svg" width="100%" alt="173 contributions in the last year">
+  <img src="assets/anime-contrib.svg" width="100%" alt="174 contributions in the last year">
 </picture>
 
 <picture>
@@ -137,4 +137,4 @@
 
 ---
 
-<sub>Updated 2026-12-21 by the Update Profile workflow. Animations respect <code>prefers-reduced-motion</code>.</sub>
+<sub>Updated 2026-12-22 by the Update Profile workflow. Animations respect <code>prefers-reduced-motion</code>.</sub>
