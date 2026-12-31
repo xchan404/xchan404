@@ -79,7 +79,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/neutral-stats.svg">
-  <img src="assets/anime-stats.svg" width="100%" alt="GitHub numbers: 8 repositories, 1 stars earned, 0 forks, 1 followers">
+  <img src="assets/anime-stats.svg" width="100%" alt="GitHub numbers: 9 repositories, 1 stars earned, 0 forks, 1 followers">
 </picture>
 
 <picture>
@@ -105,7 +105,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/neutral-contrib.svg">
-  <img src="assets/anime-contrib.svg" width="100%" alt="171 contributions in the last year">
+  <img src="assets/anime-contrib.svg" width="100%" alt="174 contributions in the last year">
 </picture>
 
 <picture>
@@ -137,4 +137,4 @@
 
 ---
 
-<sub>Updated 2026-12-30 by the Update Profile workflow. Animations respect <code>prefers-reduced-motion</code>.</sub>
+<sub>Updated 2026-12-31 by the Update Profile workflow. Animations respect <code>prefers-reduced-motion</code>.</sub>
