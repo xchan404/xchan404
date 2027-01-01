@@ -137,4 +137,4 @@
 
 ---
 
-<sub>Updated 2026-12-31 by the Update Profile workflow. Animations respect <code>prefers-reduced-motion</code>.</sub>
+<sub>Updated 2027-01-01 by the Update Profile workflow. Animations respect <code>prefers-reduced-motion</code>.</sub>
